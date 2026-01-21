@@ -1,0 +1,362 @@
+
+.form-commentaire * {
+    box-sizing: border-box;
+    margin: 0px;
+}
+
+.form-commentaire body {
+  font: 0.9em sans-serif;
+ }
+
+.form-commentaire form {
+  margin: 10px;
+  background:rgb(255, 255, 255);
+  max-width: 300px;
+  border-radius: 10px;
+  border: 1px solid rgb(0, 0, 0);
+  padding: 10px;
+}
+
+.form-commentaire input[type=text],
+.form-commentaire input[type=email],
+.form-commentaire input[type=number],
+
+.form-commentaire textarea {
+    border-radius: 5px; 
+    width : 100%;
+    background-color: rgb(196, 195, 195);
+    border: solid rgb(160, 160, 160);
+    border-width: 2px;
+}
+
+.form-commentaire input {
+    border-radius: 5px; 
+    width : 100%;
+    background-color: rgb(196, 195, 195);
+    border: solid rgb(160, 160, 160);
+    border-width: 2px;
+}
+
+.form-commentaire fieldset {
+  width : 100%;
+  border:  rgb(255, 255, 255);
+  border-width: 0px 0px 2px 0px;
+  padding: 10px;
+}
+
+.form-commentaire input:user-invalid {
+  background-color: #fba;
+  border: dotted red;
+  border-width: 3px;
+}
+
+.form-commentaire input:focus,
+.form-commentaire textarea:focus {
+  background: lightsteelblue;
+}
+
+.form-commentaire fieldset:last-of-type   {
+  text-align: center;
+  border: none;
+}
+
+.form-commentaire legend::first-letter {
+    color: rgb(0, 162, 255);
+    font-size: 125%;
+}
+
+.form-commentaire legend {
+    font-weight: 100;
+}
+.form-commentaire sup {
+    color: gray;
+    font-size: 110%;
+/*    font-weight: bold;*/
+}
+
+.form-commentaire button{
+    color: white;
+    background-color: rgb(0, 162, 255);
+    border-radius: 50px;
+    border: white;
+      padding: 8px 16px;
+ 
+}
+
+.form-commentaire input[type=range] {
+ accent-color:rgb(0, 162, 255) ;
+}
+
+.form-commentaire {
+  font-family: 'Luckiest Guy', sans-serif;
+font-weight: normal;
+font-size: 0.90rem;}
+
+
+
+
+.form-rdv * {
+    box-sizing: border-box;
+    margin: 0px;
+}
+
+.form-rdv body {
+  font: 0.9em sans-serif;
+ }
+
+ .form-rdv form {
+  margin: 10px;
+  background:rgb(255, 255, 255);
+  max-width: 700px;
+  border-radius: 10px;
+  border: 1px solid rgb(255, 255, 255);
+  padding: 10px;
+}
+
+.form-rdv input[type=tel],
+.form-rdv input[type=email],
+.form-rdv input[type=number],
+
+
+.form-rdv input {
+    border-radius: 5px; 
+    width : 300px;
+    background-color: rgb(196, 195, 195);
+    border: solid rgb(160, 160, 160);
+    border-width: 2px;
+}
+
+.form-rdv fieldset {
+  width : 100%;
+  border:  rgb(255, 255, 255);
+  border-width: 0px 0px 2px 0px;
+  padding: 10px;
+  font-family: Maven Pro;
+}
+
+.form-rdv input:user-invalid {
+  background-color: #fba;
+  border: dotted red;
+  border-width: 3px;
+}
+
+.form-rdv input:focus,
+.form-rdv textarea:focus {
+  background: rgb(255, 255, 255);
+}
+
+.form-rdv fieldset:last-of-type   {
+  text-align: center;
+  border: none;
+
+}
+
+
+
+.form-rdv legend {
+    font-weight: bold;
+}
+.form-rdv sup {
+    color: gray;
+    font-size: 110%;
+    font-weight: bold;
+}
+
+.form-rdv button{
+    color: white;
+    background-color: #415a8a;
+    border-radius: 7px;
+    border: white;
+      padding: 8px 150px;
+
+}
+.form-rdv form:invalid button {
+   background-color: #415a8a;/* Un gris clair */
+    color: #ffffff;            /* Texte gris foncé */
+    cursor: not-allowed;       /* Affiche un sens interdit au survol */
+    pointer-events: none;      /* INDISPENSABLE : Empêche physiquement le clic */
+    opacity: 0.3;              /* Le rend un peu transparent */
+}
+.form-rdv input[type="time"]:placeholder-shown {
+border-color: gray;
+}
+.form-rdv input:valid + .message::before {
+  content: "✓";
+  color: green;
+}
+
+.form-rdv input[type="time"]:user-invalid:invalid + .message::before{
+content: "Les créneaux doivent débuter à :00; :15; :30 ou :45.";
+color: red;
+font-style: italic;
+}
+
+.form-rdv input[type="tel"]:user-invalid:invalid + .message::before{
+content: "Votre numéro de téléphone doit avoir 10 chiffres et commencer par 06 ou 07.";
+color: red;
+font-style: italic;
+}
+.form-rdv input:valid {
+  background-color: rgb(255, 255, 255);
+  border-color: white;
+}
+.form-rdv h3 {
+font-family: 'Roboto Slab', serif;
+  font-weight: 600;      
+  color: #3b4c6b;     
+
+  margin-bottom: 30px;    
+  font-size: 2rem;        
+}
+
+h1 {
+
+ border-color: rgb(247, 195, 204);
+  text-align: center;
+ border-style:solid;
+
+ text-align: center;
+ }
+
+
+ /* =================== TABLEAU ============================ */
+.tab table {
+    font-family: 'Times New Roman', serif; 
+    border-collapse: separate; 
+    border-spacing: 0;
+    width: 600px; 
+    margin: 20px auto;
+    border-radius: 15px; 
+    overflow: hidden; 
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2); 
+    color: #443322;
+}
+
+
+.tab caption {
+    caption-side: bottom; 
+    text-transform: uppercase;
+    font-variant: small-caps; 
+    color: #999;
+    letter-spacing: 1px;
+    margin-top: 10px;
+    font-size: 0.9em;
+}
+
+
+.tab thead th {
+    background-color: #eb7d75;
+    color: white;
+    padding: 12px;
+    font-weight: bold;
+    border-right: 1px solid white; 
+}
+
+.tab thead th:last-child {
+    border-right: none;
+}
+
+.tab tbody tr:nth-child(odd) {
+    background-color: #fcf1e6; 
+}
+
+.tab tbody tr:nth-child(even) {
+    background-color: #fef8d3;
+}
+
+.tab td {
+    padding: 10px 15px;
+    border-right: 2px solid white; 
+    border-top: 2px solid white; 
+    font-size: larger;
+    font-weight: 500;
+}
+
+.tab td:last-child {
+    border-right: none;
+  
+}
+.tab tbody td:first-child::first-letter {
+  color: #a04039;
+  font-weight: 900;
+  font-size: x-large;
+}
+
+.tab tbody td:first-child {
+    font-weight: bold;
+    font-variant: small-caps;
+
+    
+}
+
+
+.tab tbody td:last-child::before {
+    content: "✆";  
+font-size: 1.4em;
+
+    display: inline-block;
+    color: #c4a66e;       
+
+    width: 20px;
+    height: 20px;
+
+    margin-right: 10px;   
+    margin-left: 2px;
+}
+
+.tab tbody td:nth-child(2) {
+
+font-style: italic;
+}
+.tab th::first-letter{
+color: rgb(240, 192, 180);
+}
+
+.tab tbody td:nth-child(3) {
+  text-align: center;
+}
+
+
+
+h2 {
+  font-size: xx-large;
+  text-align: center;
+   
+}
+
+span {
+  font-family: "Indie Flower", cursive;
+  font-size: xx-large ;
+}
+
+
+
+.coultab table {
+        border-collapse: collapse; /* Supprime les espaces entre les cellules */
+        font-family: sans-serif;
+        color: white; /* Texte en blanc pour la lisibilité */
+        text-align: center;
+        margin: 20px;
+    }
+
+    /* 2. Gestion des dimensions */
+    /* L'astuce demandée pour Chrome/Edge : on fixe la hauteur de ligne de base */
+  .coultab   tr {
+        height: 50px; 
+    }
+
+    /* On définit une largeur de base pour les colonnes (facultatif mais plus propre) */
+  .coultab  td {
+        width: 100px;
+        padding: 0; /* Pour éviter que le padding fausse les dimensions */
+    }
+
+    /* 3. Les Couleurs */
+    .bleu { background-color: blue; }
+    .rouge { background-color: red; }
+    .rose { background-color: pink; color: black; /* Texte noir pour le contraste sur le rose */ }
+    .vert { background-color: green; }
+    .jaune { background-color: yellow; color: black; }
+    .orange { background-color: orange; color: black; }
+    .gris { background-color: gray; }
+    .violet { background-color: purple; }

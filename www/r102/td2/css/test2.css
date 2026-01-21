@@ -1,0 +1,3 @@
+p:not(:has(em, strong)) {
+  background-color: lightgray;
+}

@@ -1,0 +1,80 @@
+/* ===========================
+    Titre
+=========================== */
+ h1 {
+
+ border-color: rgb(247, 195, 204);
+
+ border-style:solid;
+
+ text-align: center;
+ }
+
+ h2 {
+    color: #DDA0DD;
+    margin-top: 20px;
+}
+h2:hover {
+    color: #FF69B4;
+}
+
+/* ===========================
+   Listes 
+=========================== */
+ul, ol {
+    padding-left: 30px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+
+
+p:not(:has(em, strong)) {
+    background-color: rgb(211, 211, 211, 0.25);
+
+}
+
+
+pre, code {
+    background-color: #EEE;
+    color: #333;
+
+    border-radius: 5px;
+    font-family: monospace;
+    overflow-x: auto;
+}
+
+
+p::first-letter {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #FF69B4;
+}
+
+q::before {
+    content: "« ";
+    color: #FF69B4;
+}
+
+q::after {
+    content: " »";
+    color: #FF69B4;
+}
+/* ===========================
+    autre
+=========================== */
+p {
+ color:rgb(243, 217, 240);
+ background-color: #B7A1D0; 
+ }
+
+ /* image media */
+ img {
+  display: block;
+  margin: auto;
+  justify-content:center;
+  box-shadow:15px 10px;
+  border-radius: 30px;
+ } 

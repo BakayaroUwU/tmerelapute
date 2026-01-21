@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TD 2</title>
+    <link rel="stylesheet" type="text/css" href="../css/td.css" />
+
+
+  </head>
+  <body>
+    <header>
+      <h1>TD 2 - CSS</h1>
+    </header>
+    <section>
+      <h2>Questions II.2</h2>
+
+        <ol>
+          <li>
+            rgb(120,56,13) correspond à #78380D: les deux premiers nombres hexa
+            sont la valeur hexa du rouge (120= 0x78), ainsi viens la valeur hexa
+            du vert et pour finir celle du bleu.
+          </li>
+          <li>
+            <ul>
+              <li>
+                RGB: 256^3 couleurs soit 16777216 couleurs (car il a 256
+                possibilité pour chaque couleur donc 3 couleurs donc 256^3)
+              </li>
+              <li>
+                Hexa: 256^3 couleurs soit 16777216 couleurs (car il a 256
+                possibilité pour chaque couleur donc 3 couleurs donc 256^3)
+              </li>
+              <li>En HMTL et CSS, il y a que 147 couleurs nommées standard.</li>
+              <li>
+                En résumé, le RGB et l'hexa donnent le même nombre de
+                possibilité contrairement au nom de couleur qui n'en donne que
+                147.
+              </li>
+            </ul>
+          </li>
+          <li>
+            <ul>
+              <li>
+                Le RGB est simple à compréndre pour les nouveaux mais c'est
+                moins utilisé que l'hexa
+              </li>
+              <li>
+                L'hexa est plus compact, plus utilisé en CSS, c'est moins
+                lisible (on visualise moins la couleur) et difficle à ajuster,
+                dans le sens par nous-même puisque l'on ne visualise pas la
+                couleur
+              </li>
+              <li>
+                Les noms de couleurs sont très faciles à utiliser pour les
+                débutants mais le nombres est limité avec un manque de précision
+                dans la couleur.
+              </li>
+            </ul>
+          </li>
+        </ol>
+ 
+    </section>
+    <section>
+      <h2>Questions II.3.b</h2>
+
+        <ol>
+          <li>Il y a 16 noeuds de type ELEMENT et 13 noeuds de type TEXT.</li>
+          <li>
+            <pre><code>
+                &lt;body&gt;
+                  &lt;header&gt;
+                    &lt;h1&gt;Les papous&lt;/h1&gt;
+                  &lt;/header&gt;
+                  &lt;main&gt;
+                    &lt;section&gt;
+                      &lt;h2&gt;Definition&lt;/h2&gt;
+                      &lt;p&gt;Les &lt;em&gt;papous&lt;/em&gt; sont les habitants de Papouasie&lt;/p&gt;
+                    &lt;/section&gt;
+                    &lt;section&gt;
+                      &lt;h2&gt;Classification&lt;/h2&gt;
+                      &lt;ul&gt;
+                        &lt;li&gt;Les papous papa.&lt;/li&gt;
+                        &lt;li&gt;Les papous pas papa.&lt;/li&gt;
+                      &lt;/ul&gt;
+                    &lt;/section&gt;
+                  &lt;/main&gt;
+                  &lt;footer&gt;
+                    Site réalisé par &lt;i&gt;C. Levi-Strauss&lt;/i&gt; en partenariat avec &lt;i&gt;A. Franquin&lt;/i&gt;.
+                  &lt;/footer&gt;
+                &lt;/body&gt;
+            </code></pre>
+          </li>
+        </ol>
+
+    </section>
+
+    <section>
+      <h2>Questions V.1.b</h2>
+      <ul>
+        <li>
+      <pre><code>
+  ul ul li:nth-child(4) em {
+    background: red;
+  }
+
+  ul &gt; li:nth-child(2) em {
+    background: cyan;
+  }
+</code></pre></li></ul>
+    </section>
+
+    <section>
+      <h2>Questions V.1.c</h2>
+
+        <ol>
+          <li>
+            <pre><code>
+p:not(:has(em, strong)) {
+  background-color: lightgray;
+}
+
+    </code></pre>
+          </li>
+          <li>
+            :not(:has(em)): on va chercher des éléments contenant aucun em
+            tandis que :has(:not(em)) on va chercher des éléments contenant
+            d'autre chose que em
+          </li>
+        </ol>
+
+    </section>
+    <section>
+      <h2>Questions V.2</h2>
+    <ul>
+      <li><pre><code>
+        /* adresse mail */
+a[href^="mailto:"] {
+    color: red;
+}
+
+/* lien vers une page web externe à votre site */
+a[href^="http"]:not([href*="monsite.com"]) {
+    color: blue;
+}
+
+/*  lien vers une page web interne à votre site */
+a[href^="/"] {
+    color: green;
+}
+      </code></pre></li>
+    </ul></section>
+    <section><h2>Questions V.3.a</h2>
+    <ul><li>
+      <code>p:hover</code> applique le style au paragraphe lui-même lorsqu’on le survole, tandis que <code>p :hover</code> applique le style à ses descendants survolés individuellement.
+    </li></ul></section>
+  </body>
+</html>

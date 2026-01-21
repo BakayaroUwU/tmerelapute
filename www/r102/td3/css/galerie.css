@@ -1,0 +1,18 @@
+ img {
+  display: block;
+  margin: auto;
+  justify-content:center;
+  border-radius: 30px;
+
+ } 
+ .first {
+  clip-path: circle(40%);
+ }
+ .second {clip-path: ellipse(800px 1000px at 10% 20%);}
+
+ .third {
+clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+ }
+ .fourth {
+clip-path: rect(100px 1350px 1500px 5px round 50%);
+ }

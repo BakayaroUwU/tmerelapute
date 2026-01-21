@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/td.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Indie+Flower&family=My+Soul&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=My+Soul&display=swap" rel="stylesheet">
+
+  <link href="https://fonts.googleapis.com/css2?family=Maven+Pro&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;700&display=swap" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&display=swap" rel="stylesheet">
+  <title>TD 5 Fusion</title>
+</head>
+<body>
+<h1> TD 5 Fusion</h1>
+  <h2>==============================&lt; <span>Formulaire de commentaire</span> &gt;==============================</h2>
+  <div class="form-commentaire">
+    <form onsubmit="alert('Formulaire commentaire valide !');">
+      <fieldset>
+        <legend>
+          NOM <abbr title="Ce champ est obligatoire"><sup>(*)</sup></abbr>
+        </legend>
+        <input
+          type="text"
+          required="required"
+          id="t1"
+          name="msg"
+          maxlength="140"
+        />
+      </fieldset>
+
+      <fieldset>
+        <legend>
+          COURRIEL <abbr title="Ce champ est obligatoire"><sup>(*)</sup></abbr>
+        </legend>
+        <input type="email" required="required" id="t2" name="email" />
+      </fieldset>
+
+      <fieldset>
+        <legend>SITE WEB </legend>
+        <input type="url" id="t3" />
+      </fieldset>
+
+      <fieldset>
+        <legend>
+          SATISFACTION <abbr title="Ce champ est obligatoire"
+            ><sup>(*)</sup></abbr
+          >
+        </legend>
+        <input type="range" id="t4" />
+      </fieldset>
+
+      <fieldset>
+        <legend>
+          COMMENTAIRE <abbr title="Ce champ est obligatoire"
+            ><sup>(*)</sup></abbr
+          >
+        </legend>
+        <textarea
+          required="required"
+          id="t5"
+          name="msg"
+          maxlength="140"
+          rows="5"
+        ></textarea>
+      </fieldset>
+
+      <fieldset>
+        <button>Poster un commentaire</button>
+      </fieldset>
+    </form>
+  </div>
+
+  <h2> ==============================&lt; <span>Formulaire de rendez-vous</span> &gt;==============================</h2>
+  <div class="form-rdv">
+    <form onsubmit="alert('Formulaire rendez-vous valide !');">
+      <h3> Choississez un créneau de rendez-vous</h3>
+       <fieldset>
+        <legend>Téléphone<abbr title="Ce champ est obligatoire"></abbr></legend>
+        <input
+          type="tel"
+          required="required"
+          id="tt1"
+          name="tel"
+          maxlength="10"
+          pattern="0[6-7][0-9]{8}"
+          placeholder="Numéro de téléphone portable"
+        />
+        <span class="message"></span>
+      </fieldset>
+
+      <fieldset>
+        <legend>Courriel<abbr title="Ce champ est obligatoire"></abbr></legend>
+        <input type="email" required="required" id="tt2" name="email" />
+        <span class="message"></span>
+      </fieldset>
+
+      <fieldset>
+        <legend>Date<abbr title="Ce champ est obligatoire"></abbr></legend>
+        <input type="date" required="required" id="tt3"  />
+        <span class="message"></span>
+      </fieldset>
+
+      <fieldset>
+        <legend>Heure <abbr title="Ce champ est obligatoire"></abbr></legend>
+        <input type="time" required="required" id="tt4" name="time" step="900" />
+
+        <span class="message"></span>
+      </fieldset>
+
+      <fieldset>
+        <button>Envoyer</button>
+      </fieldset>
+    </form>
+  </div>
+  <h2> ========================================&lt; <span>Tableau</span> &gt;======================================== </h2>
+  <div class="tab">
+        <table>
+        <!-- Légende -->
+        <caption>
+            Annuaire des membres
+        </caption>
+        <!-- Entête -->
+        <thead>
+            <tr>
+                <th>Nom</th>
+                <th>Prénom</th>
+                <th>Date de naissance</th>
+                <th>Téléphone</th>
+            </tr>
+        </thead>
+        <!-- Corps du tableau -->
+        <tbody>
+            <tr>
+                <td>Martin</td>
+                <td>Louis</td>
+                <td>05/12/1960</td>
+                <td>0610234578</td>
+            </tr>
+            <tr>
+                <td>Le Douec</td>
+                <td>Julie</td>
+                <td>18/05/1975</td>
+                <td>0610247013</td>
+            </tr>
+            <tr>
+                <td>Jolivet</td>
+                <td>Leo</td>
+                <td>01/03/1982</td>
+                <td>0745516021</td>
+            </tr>
+            <tr>
+                <td>Merzougui</td>
+                <td>Aïssa</td>
+                <td>23/02/1962</td>
+                <td>0685417844</td>
+            </tr>
+            <tr>
+                <td>Pinto</td>                         <td>Jose</td>
+                <td>18/11/1976</td>
+                <td>0647814102</td>
+            </tr>
+        </tbody>
+    </table></div>
+      <h2> ========================================&lt; <span>Questions</span> &gt;======================================== </h2>
+     
+ 
+ <h3> 1. Différence entre les pseudo-classes</h3>
+<ul>
+    <li><strong>:first-child</strong> : Sélectionne l'élément seulement s'il est le <strong>tout premier enfant</strong> de son parent (toutes balises confondues).</li>
+    <li><strong>:first-of-type</strong> : Sélectionne le premier élément de ce <strong>type spécifique</strong> (ignorant les autres balises avant lui).</li>
+</ul>
+
+<h3> 2. Résultat de l'exercice</h3>
+<p>
+    <strong>A. <code>li ul:first-of-type { color: red; }</code></strong><br>
+    Le texte de la sous-liste devient <strong>ROUGE</strong>.<br>
+    <em>Raison :</em> La balise <code>&lt;ul&gt;</code> est bien la première de type "ul" dans la liste.
+</p>
+
+<p>
+    <strong>B. <code>li ul:first-child { color: red; }</code></strong><br>
+    <strong>Aucun effet</strong> (le texte reste noir).<br>
+    <em>Raison :</em> La balise <code>&lt;ul&gt;</code> n'est pas le tout premier enfant (c'est la balise <code>&lt;em&gt;</code> qui est en première position).
+</p>
+      <h2> =====================================&lt; <span>Tab couleur</span> &gt;===================================== </h2>
+<div class="coultab">
+<table>
+        <tr>
+            <td class="bleu" colspan="3">300×50</td>
+            <td class="rouge" rowspan="4">100×200</td>
+        </tr>
+
+        <tr>
+            <td class="rose" colspan="2" rowspan="2">200×100</td>
+            <td class="vert">100×50</td>
+            </tr>
+
+        <tr>
+            <td class="jaune">100×50</td>
+             </tr>
+
+        <tr>
+            <td class="orange" rowspan="2">100×100</td>
+            <td class="gris" colspan="2" rowspan="2">200×100</td>
+            </tr>
+
+        <tr>
+            <td class="violet">100×50</td>
+        </tr>
+    </table></div>
+</body>
+</html>
